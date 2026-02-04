@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Star Organic Food | Login</title>
+    <link rel="stylesheet" href="auth.css" />
+</head>
+
+<body>
+
+    <div class="auth-container">
+        <a href="../../index.html"
+            style="position: absolute;top: 0;left: 0; text-decoration: none;color: white; background-color: green; padding: 10px; margin: 10px;">Go
+            back</a>
+        <div class="auth-box">
+            <h2 id="formTitle">Sign In</h2>
+
+            <form id="authForm">
+                <input type="text" placeholder="Full Name" id="nameField" hidden />
+                <input type="email" placeholder="Email Address" required />
+                <input type="password" placeholder="Password" required />
+
+                <button type="submit">Continue</button>
+            </form>
+
+            <p class="toggle-text">
+                Don’t have an account?
+                <span id="toggleBtn">Sign Up</span>
+            </p>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+
+</html>
